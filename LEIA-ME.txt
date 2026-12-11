@@ -1,0 +1,4 @@
+CONTROLE DE PECAS PREMIUM
+Extraia este ZIP e envie os arquivos da pasta para Cloudflare Workers & Pages > Criar aplicativo > Carregar e implantar. Selecione a pasta extraida ou todos os arquivos dentro dela, incluindo index.html.
+Os dados ficam no aparelho/navegador. Exporte backups regularmente.
+A tela Lumi IA esta preparada visualmente, mas ainda nao conectada ao Workers AI. A conexao requer um Worker seguro; nao coloque chaves secretas no HTML.
